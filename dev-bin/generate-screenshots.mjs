@@ -74,7 +74,7 @@ function findSamples(content) {
 	 *   'B -> A\n' +
 	 *   'terminators fade'
 	 *  ),
-	 *  file: 'web/resources/favicon.png',
+	 *  file: 'web/static/favicon.png',
 	 *  size: {height: 16, width: 16},
 	 * });
 	 */
@@ -86,7 +86,7 @@ function findSamples(content) {
 			'A -> B: sequence\n' +
 			'B -> A: diagram\n'
 		),
-		file: 'web/resources/apple-touch-icon.png',
+		file: 'web/static/apple-touch-icon.png',
 		mutator: (diagram) => {
 			const base = diagram.dom();
 			const [defs] = base.getElementsByTagName('defs');
