@@ -95,6 +95,7 @@ export const render = requestHandler((req, res) => {
 	res.setHeader('Content-Security-Policy', RENDER_CSP);
 	res.setHeader('Cross-Origin-Opener-Policy', 'unsafe-none');
 	res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
+	res.setHeader('X-Robots-Tag', 'noindex,indexifembedded');
 
 	const size = {
 		height: getNumeric(urlHeight, 'height'),
@@ -128,6 +129,7 @@ export const preview = requestHandler((req, res) => {
 		'stale-if-error=86400',
 	].join(', '));
 	res.setHeader('Content-Security-Policy', PREVIEW_CSP);
+	res.setHeader('X-Robots-Tag', 'none');
 
 	const code = getQuery(req, 'c') ?? '';
 	const encoded = code

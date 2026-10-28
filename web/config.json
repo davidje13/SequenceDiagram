@@ -18,6 +18,11 @@
           }
         },
         {
+          "type": "headers",
+          "path": "/preview.html",
+          "headers": { "X-Robots-Tag": "none" }
+        },
+        {
           "type": "custom",
           "path": "/render",
           "import": "./render.js",
